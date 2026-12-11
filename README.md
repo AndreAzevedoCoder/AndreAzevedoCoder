@@ -2,15 +2,17 @@
 > Software Engineer, CoffeeHolic
 
 ### Programming Languages 🌐
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreAzevedoCoder&layout=compact)](https://github.com/nitchdev)
+[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AndreAzevedoCoder&theme=github_dark)](https://github.com/AndreAzevedoCoder)
+[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AndreAzevedoCoder&theme=github_dark)](https://github.com/AndreAzevedoCoder)
 
 ### 💻 Some stats 💻
-![AndreAzevedoCoder's Github Stats](https://github-readme-stats.vercel.app/api?username=AndreAzevedoCoder&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
+![AndreAzevedoCoder's Github Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreAzevedoCoder&theme=github_dark)
+![AndreAzevedoCoder's Streak](https://streak-stats.demolab.com/?user=AndreAzevedoCoder&theme=dark&hide_border=true)
 
 ### Tools 🛠️
 ![Git](https://img.shields.io/badge/-Git-000000?style=flat&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/-GitHub-000000?style=flat&logo=github&logoColor=FFFFFF)
-![Jira](https://img.shields.io/badge/-Jira-000000?style=flat&logo=jira-software&logoColor=white&logoColor=0052CC)
+![Jira](https://img.shields.io/badge/-Jira-000000?style=flat&logo=jira-software&logoColor=0052CC)
 ![jQuery](https://img.shields.io/badge/-jQuery-000000?style=flat&logo=jQuery&logoColor=0769AD)
 ![Linux](https://img.shields.io/badge/-Linux-000000?style=flat&logo=linux&logoColor=FCC624)
 ![Node.js](https://img.shields.io/badge/-Node.js-000000?style=flat&logo=node.js&logoColor=339933)
